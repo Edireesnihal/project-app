@@ -1,0 +1,58 @@
+.ahfirst{
+    background: linear-gradient(90deg, #ffdead, #ffb347);  
+    padding: 20px;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    border-radius: 8px 8px 0 0;  
+}
+.para{
+    
+
+   background-color:aliceblue;
+   
+    
+}
+.para li {
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.para li::before {
+    content: "✔";  
+    position: absolute;
+    left: 0;
+    color: #ff7f50; 
+    font-weight: bold;
+}
+.img{
+    
+   width: 280px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+.img:hover {
+    transform: scale(1.05); 
+}
+.divide{
+  display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #f9f9f9;   
+    padding: 30px;
+    margin: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    
+    
+}
